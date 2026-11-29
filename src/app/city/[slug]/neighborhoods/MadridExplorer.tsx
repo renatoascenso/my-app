@@ -19,7 +19,9 @@ import ListingDetailModal from "./ListingDetailModal";
 const quartierGeo = madridBoundaries as Record<string, Geometry>;
 
 // Stable reference: a new array on every render would make the map re-fly on each click.
-const MADRID_CENTER: [number, number] = [40.46, -3.69];
+// Wide enough to show UAM (Cantoblanco, north) and UC3M (Getafe, south) on load.
+const MADRID_CENTER: [number, number] = [40.43, -3.70];
+const MADRID_ZOOM = 10.75;
 
 const LeafletZoneMap = dynamic(() => import("./LeafletZoneMap"), {
   ssr: false,
@@ -119,7 +121,7 @@ export default function MadridExplorer() {
         <div>
           <LeafletZoneMap
             center={MADRID_CENTER}
-            zoom={11}
+            zoom={MADRID_ZOOM}
             zones={zones}
             selectedSlug={selectedSlug}
             onSelect={handleSelect}
