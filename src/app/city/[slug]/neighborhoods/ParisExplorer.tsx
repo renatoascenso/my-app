@@ -19,7 +19,9 @@ import ListingDetailModal from "./ListingDetailModal";
 const quartierGeo = parisBoundaries as Record<string, Geometry>;
 
 // Stable reference: a new array on every render would make the map re-fly on each click.
-const PARIS_CENTER: [number, number] = [48.82, 2.27];
+// Wide enough to show ESSEC (Cergy, north-west) and HEC (Jouy-en-Josas, south-west) on load.
+const PARIS_CENTER: [number, number] = [48.895, 2.25];
+const PARIS_ZOOM = 10.25;
 
 const LeafletZoneMap = dynamic(() => import("./LeafletZoneMap"), {
   ssr: false,
@@ -156,7 +158,7 @@ export default function ParisExplorer() {
         <div>
           <LeafletZoneMap
             center={PARIS_CENTER}
-            zoom={11}
+            zoom={PARIS_ZOOM}
             zones={zones}
             selectedSlug={selectedSlug}
             onSelect={handleSelect}

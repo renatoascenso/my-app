@@ -115,6 +115,9 @@ export default function LeafletZoneMap({
       <MapContainer
         center={center}
         zoom={zoom}
+        // Allows fractional starting zooms (e.g. Paris uses 10.25 to fit Cergy and Jouy-en-Josas);
+        // the +/− buttons still step by a whole level.
+        zoomSnap={0.25}
         scrollWheelZoom
         style={{ height: "460px", width: "100%" }}
       >
