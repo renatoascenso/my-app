@@ -18,6 +18,10 @@ import ListingDetailModal from "./ListingDetailModal";
 
 const districtGeo = copenhagenBoundaries as Record<string, Geometry>;
 
+// Wide enough to show DTU (Lyngby, north) and ITU (Ørestad, south) on load.
+const COPENHAGEN_CENTER: [number, number] = [55.722, 12.55];
+const COPENHAGEN_ZOOM = 11.25;
+
 const LeafletZoneMap = dynamic(() => import("./LeafletZoneMap"), {
   ssr: false,
   loading: () => (
@@ -124,8 +128,8 @@ export default function CopenhagenExplorer() {
       <div className="mt-8 grid gap-8 lg:grid-cols-[65fr_35fr]">
         <div>
           <LeafletZoneMap
-            center={[55.6836, 12.5645]}
-            zoom={12}
+            center={COPENHAGEN_CENTER}
+            zoom={COPENHAGEN_ZOOM}
             zones={zones}
             selectedSlug={selectedSlug}
             onSelect={handleSelect}
