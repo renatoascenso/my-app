@@ -31,6 +31,7 @@ import SantiagoExplorer from "./neighborhoods/SantiagoExplorer";
 import BogotaExplorer from "./neighborhoods/BogotaExplorer";
 import CapeTownExplorer from "./neighborhoods/CapeTownExplorer";
 import CairoExplorer from "./neighborhoods/CairoExplorer";
+import TelAvivExplorer from "./neighborhoods/TelAvivExplorer";
 import KolkataExplorer from "./neighborhoods/KolkataExplorer";
 import ViennaExplorer from "./neighborhoods/ViennaExplorer";
 import PragueExplorer from "./neighborhoods/PragueExplorer";
@@ -166,6 +167,11 @@ export const neighborhoodExplorerCopy: Record<string, { heading: string; subtitl
     heading: "Explore Cape Town's suburbs",
     subtitle:
       "Compare 37 suburbs from the Atlantic Seaboard to the Southern Suburbs by room prices, safety, and commute time to the UCT Graduate School of Business at the V&A Waterfront before comparing listings.",
+  },
+  "tel-aviv": {
+    heading: "Explore Tel Aviv's neighbourhoods",
+    subtitle:
+      "Compare 69 neighbourhoods from Ramat Aviv and the Old North to Florentin and Jaffa by room prices, safety, and commute time to Tel Aviv University before comparing listings.",
   },
   cairo: {
     heading: "Explore Cairo's districts",
@@ -316,6 +322,7 @@ export const neighborhoodExplorersBySlug: Record<string, () => React.ReactNode> 
   santiago: () => <SantiagoExplorer />,
   bogota: () => <BogotaExplorer />,
   "cape-town": () => <CapeTownExplorer />,
+  "tel-aviv": () => <TelAvivExplorer />,
   cairo: () => <CairoExplorer />,
   kolkata: () => <KolkataExplorer />,
   vienna: () => <ViennaExplorer />,

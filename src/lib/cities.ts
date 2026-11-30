@@ -3386,6 +3386,112 @@ export const cities: City[] = [
     },
   },
   {
+    slug: "tel-aviv",
+    name: "Tel Aviv",
+    country: "Israel",
+    aliases: ["Tel Aviv-Yafo", "Tel Aviv-Jaffa", "Jaffa", "Yafo", "Ramat Aviv", "Tel Aviv University", "TAU", "Coller School of Management", "Coller"],
+    rent: "₪3,000–₪5,000",
+    risk: "High rents, deposits and guarantees, and checking for a shelter",
+    bestFor: "Tel Aviv University and its Coller School of Management, Ramat Aviv, the Old North and Florentin",
+    dashboard: {
+      description:
+        "Tel Aviv is home to Tel Aviv University, Israel's largest university, whose Coller School of Management sits on the Ramat Aviv campus north of the Yarkon River. TAU has dorms next to campus (Einstein) and a short walk away (Broshim), but Coller says it has very limited on-campus housing for exchange students, so most rent a room in a shared flat. Ramat Aviv and Afeka are within walking distance of class; the Old North, the city centre and Florentin are a bus, bike or train ride away.",
+      costOfLiving: "₪6,500–9,500/month (rent, food, transport, phone)",
+      heroImage: "/cities/tel-aviv-hero.jpg",
+      heroCredit: {
+        text: "Ynhockey · CC BY-SA 4.0",
+        url: "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg",
+      },
+      quickFacts: {
+        population: "About 495,000 in Tel Aviv-Yafo (Central Bureau of Statistics, end of 2024)",
+        averageRent: "₪7,351/mo average for a rented home in Tel Aviv (Central Bureau of Statistics, Q1 2026)",
+        languages: "Hebrew; English is widely spoken, and Arabic is spoken in Jaffa",
+        transportScore: "7.2/10",
+        safetyScore: "7.0/10",
+      },
+      marketOverview: {
+        peakDemand: {
+          title: "Peak demand periods",
+          text: "August to October before the academic year starts, and February before the spring semester. Furnished rooms near campus and in the Old North go first — Coller advises setting aside two to three weeks for flat-hunting.",
+        },
+        mainChallenges: {
+          title: "Main challenges",
+          text: "Tel Aviv is Israel's most expensive rental market, and rents keep rising. Flats are often unfurnished, landlords may ask for a guarantor or a bank guarantee, and many tenants now look for a flat with a safe room (mamad) or a shelter in the building, which pushes those rents up.",
+        },
+      },
+      platforms: [
+        {
+          name: "HousingAtlas",
+          trustScore: 4.8,
+          audience: "Students who want one trusted starting point",
+          pros: [
+            "Curated & verified listings",
+            "Built-in scam and risk warnings",
+            "Free to use",
+          ],
+          cons: ["Smaller inventory while we're in early access"],
+          featured: true,
+        },
+        {
+          name: "Tel Aviv University dorms",
+          trustScore: 4.4,
+          audience: "TAU International students; exchange students only if places are available",
+          pros: [
+            "Einstein dorms next to campus, Broshim a short walk away",
+            "Contracts in English, payable from abroad for program-specific contracts",
+            "No Israeli bank account needed for program-specific contracts",
+          ],
+          cons: ["Very limited places for exchange students", "Fixed contracts that can't be ended early"],
+        },
+        {
+          name: "Yad2",
+          trustScore: 3.9,
+          audience: "Students renting a room or flat",
+          pros: [
+            "Israel's largest classifieds site",
+            "Filters by neighbourhood, price and rooms",
+            "Many listings directly from owners",
+          ],
+          cons: ["Mostly in Hebrew", "Listings go fast and aren't verified"],
+        },
+        {
+          name: "Facebook groups",
+          trustScore: 3.0,
+          audience: "International and exchange students",
+          pros: [
+            "Free to use",
+            "Rooms in shared flats and sublets in English",
+            "Recommended by Coller for exchange students",
+          ],
+          cons: [
+            "No listing verification",
+            "Scam posts",
+            "No dispute resolution",
+          ],
+        },
+      ],
+      risks: [
+        {
+          title: "Scams",
+          text: "Never pay a deposit or rent before seeing the flat (in person or on a live video call) and signing a contract. Check that the person renting it out is the owner or the main tenant, and be wary of offers far below the usual price.",
+        },
+        {
+          title: "Deposit and guarantees",
+          text: "Landlords commonly ask for a security deposit, a bank guarantee or a promissory note signed by a guarantor, plus post-dated cheques for the rent. Agree in writing on what's required, and note that municipal tax (arnona) and utilities are usually paid by the tenant.",
+        },
+        {
+          title: "Shelters and safety",
+          text: "Check where the nearest protected space is before you sign: a safe room (mamad) in the flat, a shelter in the building or a public shelter nearby. Install the Home Front Command app for alerts. Street crime is low by big-city standards, but keep an eye on bikes and phones.",
+        },
+        {
+          title: "Shabbat and transport",
+          text: "Most trains and buses stop from Friday afternoon to Saturday evening. Tel Aviv runs some free weekend buses, but if you live far from campus, plan how you'll get around at the weekend.",
+        },
+      ],
+      studentQuotes: [],
+    },
+  },
+  {
     slug: "cairo",
     name: "Cairo",
     country: "Egypt",
@@ -5669,6 +5775,7 @@ export const countryFlags: Record<string, string> = {
   "South Africa": "🇿🇦",
   Egypt: "🇪🇬",
   India: "🇮🇳",
+  Israel: "🇮🇱",
 };
 
 export const continents = ["Europe", "Asia", "North America", "South America", "Africa", "Oceania"] as const;
@@ -5706,6 +5813,7 @@ export const countryContinents: Record<string, Continent> = {
   Japan: "Asia",
   China: "Asia",
   India: "Asia",
+  Israel: "Asia",
   "South Africa": "Africa",
   Egypt: "Africa",
   Australia: "Oceania",
